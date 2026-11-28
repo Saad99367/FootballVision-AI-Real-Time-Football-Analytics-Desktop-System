@@ -1,0 +1,113 @@
+# FootballVision AI — Streamlined Configuration
+
+app:
+  name: "FootballVision AI"
+  log_level: "INFO"
+  log_dir: "outputs/logs"
+  output_dir: "outputs"
+
+model:
+  weights_path: "models/best.pt"
+  fallback_weights_path: "models/best.pt"
+  backend: "auto" # auto | onnxruntime | ultralytics
+  device: "auto" # auto | cuda | cpu
+  fp16: true
+  imgsz: 640
+  conf_threshold: 0.25
+  ball_conf_threshold: 0.06
+  iou_threshold: 0.45
+  max_detections: 100
+  class_mapping:
+    0: "ball"
+    1: "goalkeeper"
+    2: "player"
+    3: "referee"
+
+tracker:
+  algorithm: "bytetrack" # bytetrack | botsort
+  track_high_thresh: 0.45
+  track_low_thresh: 0.10
+  new_track_thresh: 0.50
+  match_thresh: 0.80
+  track_buffer: 30
+  max_history_length: 60
+  reid_enabled: false
+  appearance_weight: 0.25
+
+team_classifier:
+  color_space: "LAB"
+  min_players_to_fit: 8
+  history_votes: 12
+  min_confidence: 0.54
+  grass_hue_min: 28
+  grass_hue_max: 95
+  grass_sat_min: 35
+  grass_val_min: 30
+  upper_body_top_ratio: 0.14
+  upper_body_bottom_ratio: 0.42
+  upper_body_side_margin: 0.25
+  team_a_color_bgr: [235, 130, 50]
+  team_b_color_bgr: [65, 65, 235]
+  referee_color_bgr: [40, 215, 245]
+  goalkeeper_a_color_bgr: [245, 200, 60]
+  goalkeeper_b_color_bgr: [180, 90, 245]
+  unknown_color_bgr: [180, 180, 180]
+
+camera_motion:
+  enabled: true
+  max_corners: 220
+  quality_level: 0.01
+  min_distance: 12
+  block_size: 7
+  lk_win_size: 21
+  lk_max_level: 3
+  ransac_reproj_threshold: 3.0
+  min_inliers: 12
+  transform_type: "affine"
+  scene_cut_hist_threshold: 0.45
+  scene_cut_inlier_ratio: 0.20
+  mask_dilation_px: 12
+
+pitch:
+  length_m: 105.0
+  width_m: 68.0
+  avg_player_height_m: 1.78
+  vertical_foreshortening: 2.0
+
+ball_tracker:
+  max_prediction_frames: 15
+  max_jump_px_per_frame: 220.0
+  process_noise: 1e-2
+  measurement_noise: 1e-1
+  min_confidence: 0.06
+
+possession:
+  max_distance_px: 55.0
+  min_possession_frames: 4
+  hysteresis_frames: 5
+  release_frames: 6
+  min_ball_confidence: 0.06
+
+speed_distance:
+  window_frames: 5
+  ema_alpha: 0.30
+  max_plausible_speed_kmh: 36.0
+  stationary_deadband_kmh: 1.0
+  max_gap_seconds: 0.60
+  sprint_threshold_kmh: 24.0
+
+visualization:
+  show_bboxes: false
+  show_ellipses: true
+  show_ids: true
+  show_speed_distance: true
+  show_trails: false
+  show_heatmaps: false
+  show_fps: true
+  trail_length: 25
+  tactical_map_width: 840
+  tactical_map_height: 560
+
+performance:
+  mode: "accurate" # accurate | live
+  frame_skip: 0

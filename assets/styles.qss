@@ -1,0 +1,200 @@
+/* FootballVision AI — Dark Broadcast Analytics Theme */
+
+QMainWindow, QDialog {
+    background-color: #0e131a;
+    color: #e6edf5;
+    font-family: "Segoe UI", "Inter", sans-serif;
+    font-size: 12px;
+}
+
+QWidget {
+    background-color: transparent;
+    color: #e6edf5;
+}
+
+QMenuBar {
+    background-color: #141b24;
+    color: #dce6f2;
+    border-bottom: 1px solid #243040;
+    padding: 2px 6px;
+}
+
+QMenuBar::item:selected {
+    background-color: #223042;
+    border-radius: 4px;
+}
+
+QMenu {
+    background-color: #161f2b;
+    border: 1px solid #2b3a4e;
+    padding: 4px;
+}
+
+QMenu::item:selected {
+    background-color: #2563eb;
+    border-radius: 3px;
+}
+
+QToolBar {
+    background-color: #141b24;
+    border-bottom: 1px solid #243040;
+    spacing: 6px;
+    padding: 5px 8px;
+}
+
+QGroupBox {
+    background-color: #141b24;
+    border: 1px solid #243040;
+    border-radius: 6px;
+    margin-top: 12px;
+    padding: 8px;
+    font-weight: 600;
+    color: #9fb3c8;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 10px;
+    top: 2px;
+    padding: 0 4px;
+}
+
+QFrame#CardFrame {
+    background-color: #141b24;
+    border: 1px solid #243040;
+    border-radius: 6px;
+}
+
+QPushButton {
+    background-color: #1f2b3a;
+    color: #e6edf5;
+    border: 1px solid #304157;
+    border-radius: 5px;
+    padding: 5px 11px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #29394d;
+    border-color: #466182;
+}
+
+QPushButton:pressed {
+    background-color: #1a2431;
+}
+
+QPushButton:disabled {
+    background-color: #151c24;
+    color: #637487;
+    border-color: #202a36;
+}
+
+QPushButton#PrimaryButton {
+    background-color: #2563eb;
+    border-color: #3b82f6;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+QPushButton#PrimaryButton:hover {
+    background-color: #1d4ed8;
+}
+
+QPushButton#DangerButton {
+    background-color: #b91c1c;
+    border-color: #dc2626;
+    color: #ffffff;
+}
+
+QPushButton#DangerButton:hover {
+    background-color: #991b1b;
+}
+
+QComboBox, QSpinBox, QDoubleSpinBox, QLineEdit {
+    background-color: #101720;
+    color: #e6edf5;
+    border: 1px solid #2c3b4f;
+    border-radius: 4px;
+    padding: 4px 7px;
+}
+
+QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus, QLineEdit:focus {
+    border-color: #3b82f6;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #161f2b;
+    color: #e6edf5;
+    selection-background-color: #2563eb;
+}
+
+QCheckBox {
+    spacing: 6px;
+    color: #d0dce8;
+}
+
+QCheckBox::indicator {
+    width: 15px;
+    height: 15px;
+    border-radius: 3px;
+    border: 1px solid #3b4f68;
+    background-color: #101720;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #2563eb;
+    border-color: #3b82f6;
+}
+
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #1f2b3a;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    background: #3b82f6;
+    width: 14px;
+    height: 14px;
+    margin: -4px 0;
+    border-radius: 7px;
+}
+
+QSlider::sub-page:horizontal {
+    background: #2563eb;
+    border-radius: 3px;
+}
+
+QProgressBar {
+    background-color: #dc2626;
+    border: 1px solid #2c3b4f;
+    border-radius: 5px;
+    text-align: center;
+    color: #ffffff;
+    font-weight: 600;
+    height: 18px;
+}
+
+QProgressBar::chunk {
+    background-color: #2563eb;
+    border-radius: 4px;
+}
+
+QStatusBar {
+    background-color: #141b24;
+    color: #9fb3c8;
+    border-top: 1px solid #243040;
+}
+
+QLabel#KpiValue {
+    font-size: 16px;
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+QLabel#KpiTitle {
+    font-size: 10px;
+    color: #8fa3b8;
+    text-transform: uppercase;
+}
